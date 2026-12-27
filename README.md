@@ -6,6 +6,14 @@
 
 
 
+\# PS Council AI
+
+
+
+\#### (by ScRiGe.IT)
+
+
+
 !\[PowerShell](https://img.shields.io/badge/PowerShell-5.1-blue?logo=powershell\&logoColor=white)
 
 !\[Platform](https://img.shields.io/badge/platform-Windows-0078D6?logo=windows\&logoColor=white)
@@ -206,17 +214,17 @@ Example configuration:
 
 ```ini
 
-\# API KEYS
+\\# API KEYS
 
-ApiKeyGoogle=YOUR\_GOOGLE\_API\_KEY
+ApiKeyGoogle=YOUR\\\_GOOGLE\\\_API\\\_KEY
 
-ApiKeyGroq=YOUR\_GROQ\_API\_KEY
+ApiKeyGroq=YOUR\\\_GROQ\\\_API\\\_KEY
 
-ApiKeyRequesty=YOUR\_REQUESTY\_API\_KEY
+ApiKeyRequesty=YOUR\\\_REQUESTY\\\_API\\\_KEY
 
 
 
-\# GENERAL CONFIGURATION
+\\# GENERAL CONFIGURATION
 
 OutputLanguage=English
 
@@ -268,7 +276,7 @@ Open a Windows PowerShell 5.1 window in the project directory and run:
 
 ```powershell
 
-.\\PSCouncilAI.ps1
+.\\\\PSCouncilAI.ps1
 
 ```
 
