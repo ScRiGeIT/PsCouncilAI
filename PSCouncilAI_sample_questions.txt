@@ -1,0 +1,45 @@
+## SAMPLE QUESTION - ITALIAN
+
+1. Strategia finanziaria (Trade-off rischio/tempo/psicologia)
+Ho 10.000 euro che potrei voler usare tra 2 o 3 anni per un progetto personale, ma non è ancora sicuro. 
+È meglio scegliere uno strumento a breve termine a basso rischio e basso rendimento (es. conti deposito)
+oppure puntare su un investimento azionario a lungo termine accettando la volatilità?
+Analizza i pro e i contro delle due scelte, indicando chiaramente quale scenario favorisce una o l'altra
+e dai una raccomandazione operativa motivata senza limitarti a dire "dipende".
+
+2. Dilemma etico e pratico (Lavoro e AI)
+Un dipendente scopre che usando un'intelligenza artificiale riesce a completare in 2 ore il lavoro
+che normalmente richiede un'intera giornata. L'azienda non ha ancora regole chiare sull'uso dell'AI;
+Dovrebbe dirlo subito al proprio responsabile (rischiando di vedersi aumentare il carico di lavoro o ridurre il valore del ruolo)
+oppure tacere e usare il tempo libero per formarsi o lavorare ad altri progetti?
+Esponi le argomentazioni etiche e pragmatiche di entrambe le opzioni e poi schierati su cosa faresti tu e perché.
+
+3. Dilemma etico-sociale (Privacy vs Sicurezza)
+Per ridurre la criminalità e i tempi di risposta delle emergenze, un comune pensa di installare telecamere
+con riconoscimento facciale in tempo reale nei quartieri centrali. I cittadini sono divisi tra chi si sente
+più sicuro e chi teme una sorveglianza eccessiva. Valuta il dilemma in modo equilibrato ma concludi proponendo
+una politica concreta (con almeno 3 regole o limiti precisi) che reputi la più giusta.
+
+
+
+## SAMPLE QUESTION - ENGLISH
+
+1. Financial strategy (Risk/time/psychology trade-off)**
+I have €10,000 that I might need in 2 or 3 years for a personal project, although this is not yet certain.
+Would it be better to choose a low-risk, low-return short-term financial instrument (e.g. savings accounts or 
+fixed-term deposits), or to pursue a long-term stock market investment while accepting volatility?
+Analyze the pros and cons of both options, clearly explaining which circumstances favor one or the other, and
+provide a reasoned, actionable recommendation rather than simply saying "it depends".
+
+2. Ethical and practical dilemma (Work and AI)**
+An employee discovers that by using artificial intelligence, they can complete in 2 hours a task that would normally
+take an entire working day. The company has not yet established clear rules regarding the use of AI.Should the employee
+immediately inform their manager (risking an increased workload or a reduced perceived value of their role), or remain silent
+and use the extra time for training or working on other projects?
+Present the ethical and practical arguments for both options, then take a clear position on what you would do and why.
+
+3. Ethical and social dilemma (Privacy vs. Security)**
+To reduce crime and improve emergency response times, a municipality is considering installing real-time facial recognition cameras
+in central neighborhoods. Residents are divided between those who feel safer and those who fear excessive surveillance.
+Evaluate the dilemma in a balanced way, but conclude by proposing a concrete policy (including at least 3 specific rules or restrictions)
+that you consider the fairest approach.

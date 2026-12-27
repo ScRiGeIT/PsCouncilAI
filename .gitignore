@@ -1,0 +1,16 @@
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+secrets.ps1
+config.local.ps1
+
+# Temporary files
+*.log
+*.tmp
+*.bak
+
+# PowerShell
+*.ps1xml

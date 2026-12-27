@@ -1,0 +1,198 @@
+\# PS Council AI
+
+\#### (by ScRiGe.IT)
+
+
+
+!\[PowerShell](https://img.shields.io/badge/PowerShell-5.1-blue?logo=powershell\&logoColor=white)
+
+!\[Platform](https://img.shields.io/badge/platform-Windows-0078D6?logo=windows\&logoColor=white)
+
+!\[License](https://img.shields.io/badge/license-MIT-green.svg)
+
+\[!\[AI](https://img.shields.io/badge/AI-multi--model-purple)]() \[!\[Status](https://img.shields.io/badge/status-testing-orange)]()
+
+\[!\[Status](https://img.shields.io/badge/version-beta1-blue)]()
+
+!\[PS Council AI](PSCouncilAI\_image.png)
+
+\\
+
+PS Council AI is a PowerShell 5.1 script that brings together multiple language models from different providers to produce a shared answer through a process of comparison, peer review, and final synthesis.
+
+The project follows the general approach of Andrej Karpathy's LLM Council, but it is an independent implementation written from scratch in PowerShell. It is neither a direct port nor a refactoring of the original code.
+
+How it works
+
+The workflow is organized into three stages.
+
+\## 1. Council responses
+
+The script sends the same prompt to four AI models configured across three providers: \\
+
+| Slot | Provider | Configured model |
+
+| --- | --- | --- |
+
+| Google | Google AI | `gemini-3.5-flash-lite` |
+
+| GroqA | Groq | `qwen/qwen3.8-27b` |
+
+| RequestyA | Requesty | `nvidia/nemotron-3.5-lightning-30b-a3b` |
+
+| RequestyB | Requesty | `google/gemma-4-31b-it` |
+
+\##### Each model generates an independent response. Valid responses are collected and passed to the next stage.
+
+\## 2. Anonymous peer review
+
+Each council member evaluates the other members' responses without being given the names of the associated providers or models.
+
+The evaluation considers:
+
+Accuracy
+
+Completeness
+
+Clarity
+
+Each response receives an integer score from 1 to 10, accompanied by a brief technical explanation. Reviewers must return their evaluations in JSON format. The script cleans and parses the returned data, validates it, and aggregates the scores.
+
+Once the reviews are complete, the script builds a ranking in descending order of total scores. Reviewers' comments are retained and passed to the Chairman.
+
+\## 3. Chairman synthesis
+
+The responses are presented to the Chairman in ranking order, together with the reviewers' comments.
+
+The Chairman uses the `openai/gpt-oss-120b` model through Groq. Its task is to produce a final answer that:
+
+Uses the highest-ranked responses as its main foundation.
+
+Incorporates useful and consistent elements from other responses where appropriate.
+
+Takes into account errors highlighted by the reviewers.
+
+Does not disclose provider or model names.
+
+Ends with a brief note about the ranking results and their role in the synthesis.
+
+The ranking is not a substitute for fact-checking. It represents the outcome of the models' comparison and serves as a guide for the final synthesis.
+
+Interface and output
+
+The script uses a Windows Forms window for prompt entry:
+
+`Enter`: inserts a new line.
+
+`Ctrl + Enter`: submits the prompt and starts processing.
+
+`Esc`: cancels the operation.
+
+During execution, the console displays the models being queried, their responses, execution times, and any HTTP errors.
+
+If the Chairman produces a valid response, a dialog box allows you to save it as a Markdown (`.md`) file. The document contains the final answer followed by the council members' ranking table.
+
+The exported file uses UTF-8 with BOM encoding and applies an 80-character word wrap to the response text.
+
+Requirements
+
+Windows.
+
+Windows PowerShell 5.1 (the script uses Windows Forms and .NET Framework components).
+
+Internet connection.
+
+Valid API keys for the providers in use:
+
+Google AI Studio
+
+Groq Console
+
+Requesty
+
+The models listed above are the ones configured in the reference script. Model availability, identifiers, free-tier quotas, usage limits, and provider terms may change over time.
+
+\## 4. Configuration
+
+Clone or download the repository.
+
+Open the `.ps1` script in a text editor.
+
+Add your API keys to the dedicated variables: \\
+
+`$ApiKeyGoogle` \\
+
+`$ApiKeyGroq` \\
+
+`$ApiKeyRequesty` \\
+
+Check that the configured model identifiers and endpoints are still available from their respective providers.
+
+Save the file and run it using Windows PowerShell 5.1.
+
+> \\\\\\\*\\\\\\\*Security:\\\\\\\*\\\\\\\* Never publish API keys in the repository. Before committing, make sure the script does not contain real credentials. For regular use or project distribution, consider modifying the script to read keys from environment variables or a secrets store instead of keeping them in the source code.
+
+Running the script
+
+Open a Windows PowerShell 5.1 window in the project directory and run:
+
+```powershell
+
+.\\\\\\\\PSCouncilAI.ps1
+
+```
+
+If Windows blocks script execution because of the local execution policy, review your PowerShell execution policy settings and apply a configuration appropriate for your environment. Avoid changing the machine-wide policy without first considering the implications.
+
+Technical details
+
+Implemented as a single PowerShell script.
+
+REST HTTP calls to providers, with no dedicated AI SDK dependencies.
+
+TLS 1.2 support.
+
+Explicit UTF-8 encoding for requests and responses.
+
+Request timeout set to 240 seconds.
+
+One retry attempt when a request fails.
+
+HTTP error diagnostics, displaying the status code and response body when available.
+
+Parsing and validation of peer-review JSON responses.
+
+Failed model responses are excluded from the set of valid council members.
+
+Requests are executed sequentially. Total processing time therefore depends on the number of calls, provider response times, and any additional retry attempts.
+
+Limitations and considerations
+
+PS Council AI is an experimental, demonstrative project. Output quality depends on the selected models, their respective services, the quality of their responses, and their ability to follow the JSON format required during peer review.
+
+The review is anonymous with respect to the models' declared identities, but it is not an independent evaluation or a guarantee of correctness. Models may share the same errors, produce inconsistent judgments, or assign scores influenced by response style.
+
+API keys, as well as any usage costs or limits, remain the user's responsibility. Always verify generated information independently before using the system to make important decisions.
+
+Reference and inspiration
+
+This project draws inspiration from the architectural approach of Andrej Karpathy's LLM Council.
+
+PS Council AI is an independent PowerShell 5.1 implementation, developed from scratch and adapted to a workflow based on APIs from different providers.
+
+
+
+\## Info \& Contacts
+
+If you like this project please rate with a star!
+
+Have any question or need improvment? Send request to info@scrige.it
+
+
+
+\## License
+
+This project is distributed under the MIT License. See the `LICENSE` file for the full license text.
+
+The license applies to the code in this repository. Third-party services, models, and APIs remain subject to their own licenses and terms of use.
+
