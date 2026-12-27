@@ -7,7 +7,7 @@
 ![Platform](https://img.shields.io/badge/platform-Windows-0078D6?logo=windows\&logoColor=white)
 ![License](https://img.shields.io/badge/license-MIT-green.svg)
 ![AI](https://img.shields.io/badge/AI-multi--model-purple)
-![Status](https://img.shields.io/badge/status-testing-orange)
+![Status](https://img.shields.io/badge/status-manteined-orange)
 ![Version](https://img.shields.io/badge/version-production-blue)
 
 ![PS Council AI](PSCouncilAI\_image.png)
